@@ -1,0 +1,19 @@
+services:
+  quests:
+    build: .
+    image: geheime-quests
+    container_name: geheime-quests
+    init: true
+    restart: unless-stopped
+    environment:
+      BASE_URL: ${BASE_URL:-}
+      TZ: Europe/Berlin
+    ports:
+      - "3000:3000"
+    volumes:
+      - quests-data:/data
+      # Quests im laufenden Betrieb änderbar, ohne neuen Build
+      - ./quests:/app/quests:ro
+
+volumes:
+  quests-data:

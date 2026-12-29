@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d2b2e">
+  <title>Geheime Quests</title>
+  <link rel="icon" href="/static/icon.svg?v=__V__">
+  <link rel="stylesheet" href="/static/style.css?v=__V__">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>Geheime Quests</h1>
+      <p>Jeder bekommt eine geheime Aufgabe. Am Ende raten alle, wer was tun musste.</p>
+    </header>
+    <section id="mine" class="card stack" hidden>
+      <h2>Deine Partys</h2>
+      <div id="mine-list" class="stack"></div>
+    </section>
+    <form id="join" class="card stack">
+      <h2>Mitspielen</h2>
+      <label>Party-Code
+        <input name="code" class="code-input" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+      </label>
+      <button class="btn primary">Zur Party</button>
+    </form>
+    <form id="create" class="card stack">
+      <h2>Neue Party</h2>
+      <label>Dein Name
+        <input name="name" maxlength="20" autocomplete="given-name" required>
+      </label>
+      <button class="btn">Party erstellen</button>
+      <p class="hint">Du bist dann Host und spielst selbst mit. Erstelle die Party am besten auf deinem Handy.</p>
+    </form>
+    <p class="center"><a href="/tv">Diesen Bildschirm als Big Screen nutzen</a></p>
+  </main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/common.js?v=__V__"></script>
+  <script src="/static/index.js?v=__V__"></script>
+</body>
+</html>
